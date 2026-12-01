@@ -1,0 +1,9 @@
+*.log
+.env
+.env.*
+*.pem
+*.key
+**/kubeconfig*
+*.tfstate*
+.terraform/
+raw-evidence/
